@@ -1,0 +1,78 @@
+Welcome to Minecraft MazeRunner!
+--------------------------------
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue:
+
+------------- GENERATE MAZE -------------
+1) Read Maze from terminal
+2) Read Maze and Fix Maze
+3) Generate Random Maze
+4) Back
+
+Enter Menu item to continue: 
+
+In minecraft, navigate to where you need the maze
+to be built in Minecraft and type - done:
+
+Please enter the length and width of the maze:
+
+Maze generated successfully!
+**Printing Maze**
+Basepoint: (4848, 71, 4369)
+X X X X X X X X X X X X X X X 
+X . . . . . . . X . . . . . X 
+X . X X X X X X X . X . X X X 
+X . X . . . . . X . X . . . X 
+X . X . X X X . X . X X X . X 
+X . X . X . X . X . X . X . . 
+X . X . X . X . X . X . X X X 
+X . X . . . X . X . . . . . X 
+X . X X X . X . X X X X X . X 
+X . . . X . X . . . . . X . X 
+X X X . X . X X X . X X X . X 
+X . . . X . X . X . X . . . X 
+X . X X X . X . X . X . X X X 
+X . . . . . . . X . . . . . X 
+X X X X X X X X X X X X X X X 
+**End Printing Maze**
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+------------- BUILDING MAZE -------------
+1) Flatten Then Build
+2) Build Over Existing Terrain
+3) Back
+
+Enter Menu item to continue: 
+
+Making maze placeable
+Summoning the maze
+
+Once you exit the program the maze will be deleted and blocks replaced
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+Deleting the maze
+
+The End!

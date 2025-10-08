@@ -1,0 +1,154 @@
+
+Welcome to Minecraft MazeRunner!
+--------------------------------
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+INPUT ERROR: Please enter a value between 1 and 5
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+INPUT ERROR: Please enter a value between 1 and 5
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+------------- GENERATE MAZE -------------
+1) Read Maze from terminal
+2) Read Maze and Fix Maze
+3) Generate Random Maze
+4) Back
+
+Enter Menu item to continue: 
+
+INPUT ERROR: Please enter a value between 1 and 4
+
+------------- GENERATE MAZE -------------
+1) Read Maze from terminal
+2) Read Maze and Fix Maze
+3) Generate Random Maze
+4) Back
+
+Enter Menu item to continue: 
+
+INPUT ERROR: Please enter a value between 1 and 4
+
+------------- GENERATE MAZE -------------
+1) Read Maze from terminal
+2) Read Maze and Fix Maze
+3) Generate Random Maze
+4) Back
+
+Enter Menu item to continue: 
+Please enter the length and width of the maze:
+Maze generated successfully!
+**Printing Maze**
+Basepoint: (4848, 70, 4369)
+X . X X X 
+X . . . X 
+X X X . X 
+X . X . X 
+X . X . X 
+X . . . X 
+X X X X X 
+**End Printing Maze**
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+------------- GENERATE MAZE -------------
+1) Read Maze from terminal
+2) Read Maze and Fix Maze
+3) Generate Random Maze
+4) Back
+
+Enter Menu item to continue: 
+Please enter the length and width of the maze:
+Maze generated successfully!
+**Printing Maze**
+Basepoint: (4848, 70, 4369)
+X . X X X 
+X . . . X 
+X X X . X 
+X . X . X 
+X . X . X 
+X . . . X 
+X X X X X 
+**End Printing Maze**
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+------------- GENERATE MAZE -------------
+1) Read Maze from terminal
+2) Read Maze and Fix Maze
+3) Generate Random Maze
+4) Back
+
+Enter Menu item to continue: 
+Please enter the length and width of the maze:
+
+INPUT ERROR: Please enter a value between 1 and 4
+
+------------- GENERATE MAZE -------------
+1) Read Maze from terminal
+2) Read Maze and Fix Maze
+3) Generate Random Maze
+4) Back
+
+Enter Menu item to continue: 
+Please enter the length and width of the maze:
+Enter the maze structure:
+Maze read successfully!
+**Printing Maze**
+Basepoint: (4848, 70, 4369)
+X X X X X 
+. . . . . 
+X . X . X 
+X X X X X 
+. . . . . 
+**End Printing Maze**
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+The End!
+

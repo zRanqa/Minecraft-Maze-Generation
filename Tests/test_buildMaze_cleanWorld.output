@@ -1,0 +1,156 @@
+
+Welcome to Minecraft MazeRunner!
+--------------------------------
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+------------- GENERATE MAZE -------------
+1) Read Maze from terminal
+2) Read Maze and Fix Maze
+3) Generate Random Maze
+4) Back
+
+Enter Menu item to continue: 
+Please enter the length and width of the maze:
+Maze generated successfully!
+**Printing Maze**
+Basepoint: (4848, 70, 4369)
+X . X X X X X X X X X X X X X 
+X . . . . . . . . . . . . . X 
+X X X X X X X X X X X X X . X 
+X . . . X . . . X . . . X . X 
+X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X 
+X . X . . . X . . . X . . . X 
+X X X X X X X X X X X X X X X 
+**End Printing Maze**
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+------------- BUILDING MAZE -------------
+1) Flatten Then Build
+2) Build Over Existing Terrain
+3) Back
+
+Enter Menu item to continue: 
+Storing blocks
+Filling holes to make a platform
+Summoning the maze
+
+Once you exit the program the maze will be deleted and blocks replaced
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+ERROR: Maze already summoned generate a new maze to replace it or exit the program to delete it
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+Deleting the maze
+Clearing the holes and replacing the stored blocks
+
+------------- GENERATE MAZE -------------
+1) Read Maze from terminal
+2) Read Maze and Fix Maze
+3) Generate Random Maze
+4) Back
+
+Enter Menu item to continue: 
+Please enter the length and width of the maze:
+Maze generated successfully!
+**Printing Maze**
+Basepoint: (4848, 70, 4369)
+X . X X X X X X X X X X X X X X X X X X X X X X X 
+X . . . . . . . . . . . . . . . . . . . . . . . X 
+X X X X X X X X X X X X X X X X X X X X X X X . X 
+X . X . . . X . . . X . . . X . . . X . . . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . . . X . . . X . . . X . . . X . . . X . . . X 
+X X X X X X X X X X X X X X X X X X X X X X X X X 
+**End Printing Maze**
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+------------- BUILDING MAZE -------------
+1) Flatten Then Build
+2) Build Over Existing Terrain
+3) Back
+
+Enter Menu item to continue: 
+Storing blocks
+Filling holes to make a platform
+Summoning the maze
+
+Once you exit the program the maze will be deleted and blocks replaced
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+Deleting the maze
+Clearing the holes and replacing the stored blocks
+
+The End!
+

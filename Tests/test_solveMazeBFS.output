@@ -1,0 +1,243 @@
+
+Welcome to Minecraft MazeRunner!
+--------------------------------
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+------------- GENERATE MAZE -------------
+1) Read Maze from terminal
+2) Read Maze and Fix Maze
+3) Generate Random Maze
+4) Back
+
+Enter Menu item to continue: 
+Please enter the length and width of the maze:
+Maze generated successfully!
+**Printing Maze**
+Basepoint: (4848, 70, 4369)
+X . X X X X X X X X X X X X X X X X X X X X X X X 
+X . . . . . . . . . . . . . . . . . . . . . . . X 
+X X X X X X X X X X X X X X X X X X X X X X X . X 
+X . X . . . X . . . X . . . X . . . X . . . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . X . X . X . X . X . X . X . X . X . X . X . X 
+X . . . X . . . X . . . X . . . X . . . X . . . X 
+X X X X X X X X X X X X X X X X X X X X X X X X X 
+**End Printing Maze**
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+------------- BUILDING MAZE -------------
+1) Flatten Then Build
+2) Build Over Existing Terrain
+3) Back
+
+Enter Menu item to continue: 
+Storing blocks
+Filling holes to make a platform
+Summoning the maze
+
+Once you exit the program the maze will be deleted and blocks replaced
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+------------- SOLVE MAZE -------------
+1) Solve Manually
+2) Show Escape Route via Right Hand Method
+3) Show Escape Route via Breadth First Search
+4) Back
+
+Enter Menu item to continue: 
+
+INPUT ERROR: Please enter a value between 1 and 4
+
+------------- SOLVE MAZE -------------
+1) Solve Manually
+2) Show Escape Route via Right Hand Method
+3) Show Escape Route via Breadth First Search
+4) Back
+
+Enter Menu item to continue: 
+
+------------- SOLVE MAZE -------------
+1) Solve Manually
+2) Show Escape Route via Right Hand Method
+3) Show Escape Route via Breadth First Search
+4) Back
+
+Enter Menu item to continue: 
+
+**Searching for shortest path**
+[1] (4871,70,4392)
+[2] (4871,70,4391)
+[3] (4871,70,4390)
+[4] (4871,70,4389)
+[5] (4871,70,4388)
+[6] (4871,70,4387)
+[7] (4871,70,4386)
+[8] (4871,70,4385)
+[9] (4871,70,4384)
+[10] (4871,70,4383)
+[11] (4871,70,4382)
+[12] (4871,70,4381)
+[13] (4871,70,4380)
+[14] (4871,70,4379)
+[15] (4871,70,4378)
+[16] (4871,70,4377)
+[17] (4871,70,4376)
+[18] (4871,70,4375)
+[19] (4871,70,4374)
+[20] (4871,70,4373)
+[21] (4871,70,4372)
+[22] (4871,70,4371)
+[23] (4871,70,4370)
+[24] (4870,70,4370)
+[25] (4869,70,4370)
+[26] (4868,70,4370)
+[27] (4867,70,4370)
+[28] (4866,70,4370)
+[29] (4865,70,4370)
+[30] (4864,70,4370)
+[31] (4863,70,4370)
+[32] (4862,70,4370)
+[33] (4861,70,4370)
+[34] (4860,70,4370)
+[35] (4859,70,4370)
+[36] (4858,70,4370)
+[37] (4857,70,4370)
+[38] (4856,70,4370)
+[39] (4855,70,4370)
+[40] (4854,70,4370)
+[41] (4853,70,4370)
+[42] (4852,70,4370)
+[43] (4851,70,4370)
+[44] (4850,70,4370)
+[45] (4849,70,4370)
+
+**Maze Solved**
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+
+------------- SOLVE MAZE -------------
+1) Solve Manually
+2) Show Escape Route via Right Hand Method
+3) Show Escape Route via Breadth First Search
+4) Back
+
+Enter Menu item to continue: 
+
+------------- SOLVE MAZE -------------
+1) Solve Manually
+2) Show Escape Route via Right Hand Method
+3) Show Escape Route via Breadth First Search
+4) Back
+
+Enter Menu item to continue: 
+
+**Searching for shortest path**
+[1] (4871,70,4392)
+[2] (4871,70,4391)
+[3] (4871,70,4390)
+[4] (4871,70,4389)
+[5] (4871,70,4388)
+[6] (4871,70,4387)
+[7] (4871,70,4386)
+[8] (4871,70,4385)
+[9] (4871,70,4384)
+[10] (4871,70,4383)
+[11] (4871,70,4382)
+[12] (4871,70,4381)
+[13] (4871,70,4380)
+[14] (4871,70,4379)
+[15] (4871,70,4378)
+[16] (4871,70,4377)
+[17] (4871,70,4376)
+[18] (4871,70,4375)
+[19] (4871,70,4374)
+[20] (4871,70,4373)
+[21] (4871,70,4372)
+[22] (4871,70,4371)
+[23] (4871,70,4370)
+[24] (4870,70,4370)
+[25] (4869,70,4370)
+[26] (4868,70,4370)
+[27] (4867,70,4370)
+[28] (4866,70,4370)
+[29] (4865,70,4370)
+[30] (4864,70,4370)
+[31] (4863,70,4370)
+[32] (4862,70,4370)
+[33] (4861,70,4370)
+[34] (4860,70,4370)
+[35] (4859,70,4370)
+[36] (4858,70,4370)
+[37] (4857,70,4370)
+[38] (4856,70,4370)
+[39] (4855,70,4370)
+[40] (4854,70,4370)
+[41] (4853,70,4370)
+[42] (4852,70,4370)
+[43] (4851,70,4370)
+[44] (4850,70,4370)
+[45] (4849,70,4370)
+
+**Maze Solved**
+
+------------- MAIN MENU -------------
+1) Generate Maze
+2) Build Maze in Minecraft
+3) Solve Maze
+4) Show Team Information
+5) Exit
+
+Enter Menu item to continue: 
+Deleting the maze
+Clearing the holes and replacing the stored blocks
+
+The End!
+
